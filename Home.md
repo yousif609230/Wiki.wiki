@@ -1,9 +1,11 @@
 # git commands
 ### general commands
+* git init >> to create git repo in the current directory
 * git status >> to show the status of the repo
 * git add (fileName) OR (.) >> to start track one files or . for entire directory
 * git diff >> to show the exact changes that have been done in the file
 * git log >> to see all commits and who made changes 
+* git reset --hard (CommitID) >> to rollback to specific commit
 
 ### git push life sycle
 1. git add (fileName) OR (.) >> to start track one files or . for entire directory
