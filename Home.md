@@ -5,3 +5,4 @@
 * git diff >> to show the exact changes that have been done in the file
 
 ### git push life sycle
+1. git commit -m "comment" >> to commit the changes that you done , -m to add a comment for this commit
