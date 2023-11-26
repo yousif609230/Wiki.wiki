@@ -8,5 +8,5 @@
 * git reset --hard (CommitID) >> to rollback to specific commit
 
 ### git push life sycle
-1. git add (fileName) OR (.) >> to start track one files or . for entire directory , this command only if we have new file added
+1. git add (fileName) OR (.) >> to start track one files or . for entire directory , this first command when do any changes before the commit
 2. git commit -m "comment" >> to commit the changes that you done , -m to add a comment for this commit
