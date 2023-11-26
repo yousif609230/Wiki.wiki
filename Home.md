@@ -6,6 +6,7 @@
 * git diff >> to show the exact changes that have been done in the file
 * git log >> to see all commits and who made changes 
 * git reset --hard (CommitID) >> to rollback to specific commit
+* git remote -v >> to show you which repo you are using now and make changes to
 
 ### git push life sycle
 1. git add (fileName) OR (.) >> to start track one files or . for entire directory , this first command when do any changes before the commit
