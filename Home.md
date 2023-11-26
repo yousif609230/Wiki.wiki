@@ -7,6 +7,8 @@
 * git log >> to see all commits and who made changes 
 * git reset --hard (CommitID) >> to rollback to specific commit
 * git remote -v >> to show you which repo you are using now and make changes to
+* git checkout -b (branchName) >> to logout from the current branch and create new branch
+* git switch (branchName) >> to switch from one branch to another
 
 ### git push life sycle
 1. git add (fileName) OR (.) >> to start track one files or . for entire directory , this first command when do any changes before the commit
