@@ -11,6 +11,10 @@
 * git checkout -b (branchName) >> to logout from the current branch and create new branch
 * git switch (branchName) >> to switch from one branch to another
 
+### git branching
+* git branch (AnyName) >> will create new branch
+* git switch (branchName) >> to switch from one branch to another
+
 ### git push life sycle
 1. git add (fileName) OR (.) >> to start track one files or . for entire directory , this first command when do any changes before the commit
 2. git commit -m "comment" >> to commit the changes that you done , -m to add a comment for this commit
