@@ -1,5 +1,4 @@
-## my access token
-###############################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###############################
+
 # git commands
 ### general commands
 * git init >> to create git repo in the current directory
