@@ -1,8 +1,8 @@
-docker run (container name) >> download and start the container
-docker run -d (container name) >> same as run but it will run the container in the background
-docker run -e (container name) >> -e command will pass envirnmental variable inside the container
-docker run (container name):(tag number) >> it will run specific version of the container
-docker run -it (container name) >> it will run the container with interaction option , for example when you run this with linux it will let you in the container 
+docker run (container name) >> download and start the container  
+docker run -d (container name) >> same as run but it will run the container in the background  
+docker run -e (container name) >> -e command will pass envirnmental variable inside the container  
+docker run (container name):(tag number) >> it will run specific version of the container  
+docker run -it (container name) >> it will run the container with interaction option , for example when you run this with linux it will let you in the container  
 docker attach (container name or ID) >> bring the background container to the front , it use with previos command 
 docker ps >> shows running container
 docker container stats >> shows the preformance , CPU , RAM usage of all containers
