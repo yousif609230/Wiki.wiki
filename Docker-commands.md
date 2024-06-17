@@ -1,3 +1,4 @@
+* docker info >> show you details and information about docker like how many image you have and how many container running and stopped
 * docker run (container name) >> download and start the container  
 * docker run -d (container name) >> same as run but it will run the container in the background  
 * docker run -e (container name) >> -e command will pass envirnmental variable inside the container  
