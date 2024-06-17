@@ -1,22 +1,22 @@
-docker run (container name) >> download and start the container  
-docker run -d (container name) >> same as run but it will run the container in the background  
-docker run -e (container name) >> -e command will pass envirnmental variable inside the container  
-docker run (container name):(tag number) >> it will run specific version of the container  
-docker run -it (container name) >> it will run the container with interaction option , for example when you run this with linux it will let you in the container  
-docker attach (container name or ID) >> bring the background container to the front , it use with previos command 
-docker ps >> shows running container
-docker container stats >> shows the preformance , CPU , RAM usage of all containers
-docker top (container name) >> shows running proccess in the container
-docker ps -a >> shows running and stopped container
-docker kill (container name) >> to force stop running conrainer 
-docker stop (container name) >> to stop running conrainer 
-docker start (container name) >> to start running conrainer
-docker rm (container name) >> remove the container but not the image , it also remove it from ps command
-docker system prune >> it will delete all containers with images
-docker rmi (image name) >> remove image 
-docker images >> shows downloaded images
-docker history (image ID) >> it will tell you how this images has been build in dockerfile
-docker port (container name)>> shows all ports open inside the container  
+* docker run (container name) >> download and start the container  
+* docker run -d (container name) >> same as run but it will run the container in the background  
+* docker run -e (container name) >> -e command will pass envirnmental variable inside the container  
+* docker run (container name):(tag number) >> it will run specific version of the container  
+* docker run -it (container name) >> it will run the container with interaction option , for example when you run this with linux it will let you in the container  
+* docker attach (container name or ID) >> bring the background container to the front , it use with previos command  
+* docker ps >> shows running container  
+* docker container stats >> shows the preformance , CPU , RAM usage of all containers  
+* docker top (container name) >> shows running proccess in the container  
+* docker ps -a >> shows running and stopped container  
+* docker kill (container name) >> to force stop running conrainer  
+* docker stop (container name) >> to stop running conrainer  
+* docker start (container name) >> to start running conrainer  
+* docker rm (container name) >> remove the container but not the image , it also remove it from ps command  
+* docker system prune >> it will delete all containers with images  
+* docker rmi (image name) >> remove image   
+* docker images >> shows downloaded images  
+* docker history (image ID) >> it will tell you how this images has been build in dockerfile  
+* docker port (container name)>> shows all ports open inside the container   
 docker pull (image name) >> same as run but it only download the image without running\
 docker exec (container name) (command) >> run specific command within the running container and shows the output 
 docker search (image name) >> it will search for all simmilir image in the repository
