@@ -17,27 +17,27 @@
 * docker images >> shows downloaded images  
 * docker history (image ID) >> it will tell you how this images has been build in dockerfile  
 * docker port (container name)>> shows all ports open inside the container   
-docker pull (image name) >> same as run but it only download the image without running\
-docker exec (container name) (command) >> run specific command within the running container and shows the output 
-docker search (image name) >> it will search for all simmilir image in the repository
-docker inspect (container name) >> it will give you more information abount the container such as networking and hard drive
-docker logs (container name) >> it will display the logs from the conrainer 
-docker build -t dockerid/AnyApplicationName:latest .  >> this mean build an image and put a name for it which is (AnyApplicationName) following by : latest for version
-docker-compose up >> to build a docker compose 
-docker-compose down >> to distroy the docker compose
+* docker pull (image name) >> same as run but it only download the image without running\  
+* docker exec (container name) (command) >> run specific command within the running container and shows the output  
+* docker search (image name) >> it will search for all simmilir image in the repository  
+* docker inspect (container name) >> it will give you more information abount the container such as networking and hard drive  
+* docker logs (container name) >> it will display the logs from the conrainer   
+* docker build -t dockerid/AnyApplicationName:latest .  >> this mean build an image and put a name for it which is (AnyApplicationName) following by : latest for version  
+* docker-compose up >> to build a docker compose  
+* docker-compose down >> to distroy the docker compose  
 
 ### port mapping:
-docker run -P mappingPort(443):actualPort(80) >> with this option we will access the service using our (host IP:443)
+* docker run -P mappingPort(443):actualPort(80) >> with this option we will access the service using our (host IP:443)  
 
 ### volume:
-docker volume create (AnyName) >> to create docker volume and put it in local host TheDefaultDir( "/var/lib/docker/volumes/portainer_data/_data")
-docker volume rm (VolumeName) >> to remove volumes
-docker run -v (myLocalCreatedVolume OR local path):(dockerContainerHomeDirectory) >> to map the container home directory with Local Directory
-docker run -v (ContainerPath) >> if we dont need to map path inside container to our local
+* docker volume create (AnyName) >> to create docker volume and put it in local host TheDefaultDir( "/var/lib/docker/volumes/portainer_data/_data")  
+* docker volume rm (VolumeName) >> to remove volumes  
+* docker run -v (myLocalCreatedVolume OR local path):(dockerContainerHomeDirectory) >> to map the container home directory with Local Directory  
+* docker run -v (ContainerPath) >> if we dont need to map path inside container to our local  
 
 ### Dockerfile:
-docker build (path of Dockerfile File) >> we use this if our docker build file named [Dockerfile)
-docker build -f (name of file if its different from Dockerfile) (path) >> we use this if our docker build file named anything other than [Dockerfile)
+* docker build (path of Dockerfile File) >> we use this if our docker build file named [Dockerfile)  
+* docker build -f (name of file if its different from Dockerfile) (path) >> we use this if our docker build file named anything other than [Dockerfile)  
 
 
 docker swarm:
