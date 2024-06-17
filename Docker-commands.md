@@ -1,6 +1,7 @@
 * docker info >> show you details and information about docker like how many image you have and how many container running and stopped
 * docker run (container name) >> download and start the container  
 * docker run -d (container name) >> same as run but it will run the container in the background  
+* docker run -n (container name) >> same as run but it will run the container with the custom name you provide  
 * docker run -e (container name) >> -e command will pass envirnmental variable inside the container  
 * docker run (container name):(tag number) >> it will run specific version of the container  
 * docker run -it (container name) >> it will run the container with interaction option , for example when you run this with linux it will let you in the container  
