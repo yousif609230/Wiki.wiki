@@ -7,7 +7,7 @@
 * docker run -it (container name) >> it will run the container with interaction option , for example when you run this with linux it will let you in the container  
 * docker attach (container name or ID) >> bring the background container to the front , it use with previos command  
 * docker ps >> shows running container  
-* docker container stats >> shows the preformance , CPU , RAM usage of all containers  
+* docker stats >> shows the preformance , CPU , RAM usage of all containers  
 * docker top (container name) >> shows running proccess in the container  
 * docker ps -a >> shows running and stopped container  
 * docker kill (container name) >> to force stop running conrainer  
