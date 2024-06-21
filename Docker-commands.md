@@ -41,6 +41,9 @@
 * docker build (path of Dockerfile File) >> we use this if our docker build file named [Dockerfile)  
 * docker build -f (name of file if its different from Dockerfile) (path) >> we use this if our docker build file named anything other than [Dockerfile)  
 
+### Docker Networking:
+* docker network ls >> shows all networks in docker  
+* docker network inspect (networkName) >> to give you all detail of the network  
 
 docker swarm:
 docker swarm init >> to active docker swarm on the host
