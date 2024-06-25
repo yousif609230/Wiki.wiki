@@ -47,3 +47,19 @@
 
 docker swarm:
 docker swarm init >> to active docker swarm on the host
+
+### Dockerfile instruction
+
+FROM (Base image:TAG) >> choose the base image for your app  
+    
+RUN (Shell command) >> to execute any shell command , example: yum update , mkdir , cd  
+
+CMD (app name) >> to run the software contained in the image , NOTE:only one CMD can use per dockerfile  
+  
+EXPOSE (port number) >> to expose the application in specific port  
+  
+ENV (values) >> to add envirnmental variable  
+  
+ADD & COPY (file path) >> to copy files from host machine to the container  
+  
+WORKDIR (directory) >> to go to the specific directory when need to use run or cmd command
