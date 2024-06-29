@@ -62,4 +62,12 @@ ENV (values) >> to add envirnmental variable
   
 ADD & COPY (file path) >> to copy files from host machine to the container  
   
-WORKDIR (directory) >> to go to the specific directory when need to use run or cmd command
+WORKDIR (directory) >> to go to the specific directory when need to use run or cmd command  
+  
+  
+### Docker Compose  
+  
+* Docker compose build >> to build the compose component  
+* Docker compose up >> to bring the containers up  
+* docker compose >> to bring the containers down  
+
