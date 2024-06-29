@@ -71,3 +71,21 @@ WORKDIR (directory) >> to go to the specific directory when need to use run or c
 * Docker compose up >> to bring the containers up  
 * docker compose >> to bring the containers down  
 
+version: '3'  
+services:  
+  jenkins: # here to use any name FYI  
+    container_name: jenkins #container name  
+    image: jenkins/docker #image that will be used  
+    build: #if we have Dockerfile we need to build it  
+      context: ./pipeline #the path for Dockerfile  
+      Dockerfile: Dockerfile.dev #if we have Dockerfile with defferent name  
+      args: #if i have envirnmtal variable need to pass to dockerfile  
+        USER_NAME: admin  
+        URL: http://google.com  
+    ports: # to map ports  
+      - "8080:8080"   
+    volumes: #to mount volume  
+      - $PWD/jenkins_home:/var/jenkins_home  
+      - /var/run/docker.sock:/var/run/docker.sock  
+    networks: #to create a network and assign the container to the network  
+      - net  
