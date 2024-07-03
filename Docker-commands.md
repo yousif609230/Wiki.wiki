@@ -70,4 +70,6 @@ WORKDIR (directory) >> to go to the specific directory when need to use run or c
 * Docker compose build >> to build the compose component  
 * Docker compose up >> to bring the containers up  
 * docker compose >> to bring the containers down  
-* Docker compose push >> to push all images created by build to the hub
+* Docker compose push >> to push all images created by build to the hub  
+* Docker compose logs [service] >> to see all logs
+* Docker compose logs --tail=10 >> show me the last 10 line from the logs
