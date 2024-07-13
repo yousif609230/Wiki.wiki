@@ -9,3 +9,8 @@
 * pods >> to see the pods  
 * deploy >> to check deployments  
 * nodes >> to check all workers and controller on the cluster  
+
+## Node Managment
+* kubectl drain <NodeName> >> to remove the node from the cluster
+* kubectl drain <NodeName> --ignore-daemonsets >> to remove the node from the cluster with ignore if any daemonset is apply
+* kubectl uncordon <NodeName>  >> to revert the node back to the cluster
