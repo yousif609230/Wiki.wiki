@@ -9,7 +9,8 @@
 * get pods >> to see the pods  
 * get deploy >> to check deployments  
 * get nodes >> to check all workers and controller on the cluster  
-* exec <PodName> -c <ContainerName> >> to open the container and execute command within it
+* exec <PodName> -c <ContainerName> >> to open the container and execute command within it  
+* api-resources >> shows all the api resources you can use like pod , deploy , cronjob ...  
 
 ## Node Managment
 * kubectl drain <NodeName> >> to remove the node from the cluster
