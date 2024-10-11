@@ -1,1 +1,10 @@
-** helm list >> to list all helm deployments
+* helm list >> to list all helm deployments in all namespaces  
+* helm repo list >> list all installed repo  
+* helm repo add (Name) (url) >> to download the repo  
+* helm install (AnyName) (chartName) --version (VerNum)  >> to install the app with default values  
+* helm install (AnyName) (chartName) --version (VerNum) --set (key=Values)  >> to install the app with custom values 
+* helm install (AnyName) (chartName) --version (VerNum) --dry-run  >> to dry run the installation or the app  
+* helm install (AnyName) (chartName) --version (VerNum)  >> to install the app with default values  
+* helm upgrade (AnyName) (chartName) --version (VerNum)  >> to upgrade the app with new values or versions  
+* helm template (AnyName) (chartName) --version (VerNum) >> to get output of all yaml files in this chart  
+* helm get notes (ReleaseName) >> to get information output simmilier to what you are getting when installing the app
