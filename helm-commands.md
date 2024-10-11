@@ -1,0 +1,1 @@
+helm list >> to list all helm deployments
