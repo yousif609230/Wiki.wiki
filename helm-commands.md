@@ -1,1 +1,1 @@
-helm list >> to list all helm deployments
+** helm list >> to list all helm deployments
