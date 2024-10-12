@@ -13,5 +13,6 @@
 * helm get values (ReleaseName) --revision (revNumber) >> to get values [--set ] provided by user when installed the app for specific revision  
 * helm history (ReleaseName) >> to get deployments history  
 * helm install (AnyName) (chartName) --version (VerNum) --wait --timeout (Seconds) >> this will not show you success install untill pods are in running status  
+* helm install (AnyName) (chartName) --version (VerNum) --atomic --timeout (Seconds) >> this will not show you success install untill pods are in running status , if the pods failed it will rollback to the previos version automatecally 
 
 
